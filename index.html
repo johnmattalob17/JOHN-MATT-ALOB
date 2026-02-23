@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>John Matt Alob | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Outfit',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#e2e8f0;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    padding:20px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(15,23,42,0.8);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav a{
+    margin-left:30px;
+    text-decoration:none;
+    color:#cbd5e1;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* MAIN */
+.main{
+    padding:160px 80px 80px 80px;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    margin-bottom:120px;
+}
+
+.hero-img{
+    width:190px;
+    height:190px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #38bdf8;
+    box-shadow:0 0 40px rgba(56,189,248,0.6);
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.typing{
+    font-size:20px;
+    color:#38bdf8;
+    font-weight:600;
+}
+
+/* SECTION */
+section{
+    margin-bottom:100px;
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h3{
+    font-size:30px;
+    margin-bottom:25px;
+    text-align:center;
+    color:#38bdf8;
+}
+
+/* CARD */
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:15px;
+    transition:0.4s;
+    border:1px solid #334155;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.5);
+    border-color:#38bdf8;
+}
+
+/* SKILLS */
+.skill{
+    margin-bottom:18px;
+}
+
+.skill-name{
+    margin-bottom:6px;
+}
+
+.skill-bar{
+    background:#334155;
+    height:8px;
+    border-radius:20px;
+}
+
+.skill-fill{
+    height:8px;
+    border-radius:20px;
+    background:linear-gradient(90deg,#38bdf8,#6366f1);
+}
+
+/* CONTACT */
+#contact p{
+    text-align:center;
+    margin:10px 0;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:40px;
+    font-size:14px;
+    color:#94a3b8;
+    border-top:1px solid #1e293b;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        padding:20px;
+    }
+    nav div{
+        margin-top:10px;
+    }
+    .main{
+        padding:140px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>John Matt Alob</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#objective">Objective</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="main">
+
+    <div class="hero" id="about">
+        <img src="logo.jpg" alt="John Matt" class="hero-img">
+        <h1>John Matt Alob</h1>
+        <div class="typing" id="typing"></div>
+    </div>
+
+    <section id="objective">
+        <h3>Career Objective</h3>
+        <div class="card">
+            <p>
+                A passionate BSIT student focused on building innovative
+                systems and continuously improving programming and
+                problem-solving skills.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h3>Skills</h3>
+        <div class="card-grid">
+            <div class="card">
+                <div class="skill">
+                    <div class="skill-name">HTML</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:90%"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-name">CSS</div>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width:85%"></div>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h3>Projects</h3>
+        <div class="card-grid">
+            <div class="card">
+                <h4>Manokang Bayan Ordering System</h4>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h3>Contact</h3>
+        <p>Email: johnmattalob17@gmail.com</p>
+        <p>Contact: 09123456789</p>
+    </section>
+
+</div>
+
+<footer>
+    © 2026 John Matt Alob | All Rights Reserved
+</footer>
+
+<script>
+const text = "BS Information Technology | 3rd Year";
+let i = 0;
+
+function typingEffect(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typingEffect, 60);
+    }
+}
+typingEffect();
+</script>
+
+</body>
+</html>
